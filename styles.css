@@ -1,0 +1,101 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+html, body {
+
+  overflow-x: hidden;
+
+}
+a{
+    color: black;
+}
+.nav-bar {
+    width: 100%;
+    height: 88px;
+    background-color: white;
+    position: fixed;
+     z-index: 1;
+    top: 0;
+    left: 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+   
+}
+img, div {
+  max-width: 100%;
+}
+.firstdiv {
+    width: 100%;
+    height: 717px;
+
+    margin-top: 88px;
+}
+
+#mainimg {
+    width: 100%;
+    height: 717px;
+}
+
+.utility-search {
+    display: flex;
+    align-items: center;
+}
+
+button {
+    margin-left: 40px;
+    border: none;
+    background-color: white;
+    font-size: 16px;
+}
+
+.explore-sele {
+    width: 100%;
+    height: 893px;
+    padding: 0px 120px;
+    margin-top: 48px;
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 80px;
+}
+
+.exse {
+    width: 304px;
+    height: 412px;
+    background-color: bisque;
+}
+
+.eximags {
+    width: 304px;
+    height: 412px;
+}
+
+ul {
+    list-style-type: none;
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5px;
+}
+
+.some {
+    width: 100%;
+    height: 176px;
+    position: relative;
+    bottom: 140px;
+    padding-inline-start: 24px 48px 48px 48px;
+    display: flex;
+    align-items: center;
+}
+
+#insome {
+    width: 807px;
+    height: 104px;
+    margin: auto;
+}
+.iconic{
+     width: 720px;
+    height: 88px;
+    background-color: blueviolet;
+}
